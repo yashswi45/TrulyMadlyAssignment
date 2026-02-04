@@ -1,0 +1,17 @@
+ai_ops_assistant/
+├── agents/
+│   ├── __init__.py
+│   ├── planner.py    # Generates JSON plan
+│   ├── executor.py   # Iterate & call tools
+│   └── verifier.py   # Checks output & loops back if needed
+├── tools/
+│   ├── __init__.py
+│   ├── github_tool.py
+│   └── weather_tool.py
+├── llm/
+│   ├── __init__.py
+│   └── setup.py      # Initialize your LLM (Gemini/OpenAI)
+├── main.py           # Streamlit app or FastAPI
+├── requirements.txt
+├── .env.example
+└── README.md
